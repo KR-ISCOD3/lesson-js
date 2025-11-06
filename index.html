@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+</body>
+<script>
+    fetch('https://meal-db-sandy.vercel.app/meals', {
+      headers: {
+        'X-DB-NAME': '455da106-971d-4b01-9cc6-7f85283c7a9f'
+      }
+    })
+    .then(res => res.json())
+    .then(data => console.table(data))
+    .catch(err => console.error(err));
+</script>
+</html>
